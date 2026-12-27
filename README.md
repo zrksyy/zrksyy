@@ -23,7 +23,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d0a1a,35:312e81,65:7c3aed,100:db2777&amp;height=230&amp;section=header&amp;text=Khadiq%20Zarkasy&amp;fontSize=52&amp;fontColor=f5f0ff&amp;fontAlignY=38&amp;desc=%E7%9C%9F%E5%A4%9C%E4%B8%AD%E3%81%AE%E6%A1%9C%20%C2%B7%20Midnight%20Sakura%20Developer&amp;descSize=17&amp;descAlignY=58&amp;animation=fadeIn" width="100%" alt="Animated midnight sakura header banner with the name Khadiq Zarkasy"/>
+<img src="assets/banners/khadiq-scene-banner.gif" width="100%" alt="Animated scene banner with the name Khadiq Zarkasy and Midnight Sakura Developer subtitle"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=C4B5FD&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=42&amp;lines=Informatics+Student+from+Indonesia;Java+%26+JavaScript+Developer;Building+anime-inspired+software;Blue+hydrangea%2C+midnight+code" alt="Typing animation: Informatics student from Indonesia, Java and JavaScript developer, building anime-inspired software"/>
 
@@ -189,14 +189,6 @@ Halo! I'm **Khadiq Zarkasy**, an **Informatics student from Indonesia** who buil
 </div>
 
 Anime is where a lot of my design taste comes from — soft colors, expressive characters, and worlds that feel hand-crafted. All artwork in this profile is **original SVG illustration** made for this README (no copyrighted characters, no hotlinked GIFs), so it loads fast and never breaks.
-
-### 🎬 Featured Scene · お気に入りのシーン
-
-<div align="center">
-
-<img src="assets/anime/tiktok-featured.gif" width="325" alt="Looping preview of the featured TikTok scene"/>
-
-</div>
 
 <details>
 <summary>🌸 A little sakura wisdom</summary>
