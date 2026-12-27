@@ -13,6 +13,7 @@
   EMAIL             = khadiqzarkasy16@gmail.com
   LINKEDIN          = https://www.linkedin.com/in/khadiq-zarkasy-968363391/
   SPOTIFY_PROFILE   = https://open.spotify.com/user/31pvejhzjnt5m4xb5l6gkmrhhhze
+  FEATURED_TIKTOK   = https://www.tiktok.com/@m0nkeyd1ucky/video/7574858475881237767
 
   Palette — Midnight Sakura × Cyberpunk × Blue Hydrangea
   Background #0d0a1a · Card #120e24 · Lavender #c4b5fd · Sakura pink #f472b6
@@ -188,6 +189,14 @@ Halo! I'm **Khadiq Zarkasy**, an **Informatics student from Indonesia** who buil
 </div>
 
 Anime is where a lot of my design taste comes from — soft colors, expressive characters, and worlds that feel hand-crafted. All artwork in this profile is **original SVG illustration** made for this README (no copyrighted characters, no hotlinked GIFs), so it loads fast and never breaks.
+
+### 🎬 Featured Scene · お気に入りのシーン
+
+<div align="center">
+
+<img src="assets/anime/tiktok-featured.gif" width="325" alt="Looping preview of the featured TikTok scene"/>
+
+</div>
 
 <details>
 <summary>🌸 A little sakura wisdom</summary>
