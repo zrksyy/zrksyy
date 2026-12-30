@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Khadiq Zarkasy — Informatics Student and Software Developer profile card in Brutalism and Liquid Glass style">
+  <defs>
+    <!-- Soft liquid glow orbs behind the glass -->
+    <filter id="orbBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <!-- Specular liquid glass surface gradient -->
+    <linearGradient id="glassFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1738" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#120e24" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#1a1233" stop-opacity="0.82"/>
+    </linearGradient>
+    <!-- Liquid sheen highlight -->
+    <linearGradient id="glassSheen" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="35%" stop-color="#7dd3fc" stop-opacity="0.05"/>
+      <stop offset="70%" stop-color="#f472b6" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <!-- Iridescent brutalist border -->
+    <linearGradient id="brutalBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9e4ff"/>
+      <stop offset="50%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <!-- Clip to main card -->
+    <clipPath id="cardClip">
+      <rect x="16" y="14" width="1160" height="154" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1200" height="190" fill="#0d0a1a"/>
+
+  <!-- Subtle brutalist dot grid -->
+  <g fill="#3b2d63" opacity="0.45">
+    <circle cx="40" cy="30" r="1.2"/><circle cx="80" cy="30" r="1.2"/><circle cx="120" cy="30" r="1.2"/><circle cx="160" cy="30" r="1.2"/>
+    <circle cx="1040" cy="150" r="1.2"/><circle cx="1080" cy="150" r="1.2"/><circle cx="1120" cy="150" r="1.2"/><circle cx="1160" cy="150" r="1.2"/>
+  </g>
+
+  <!-- Hard brutalist offset shadow -->
+  <rect x="24" y="22" width="1160" height="154" rx="4" fill="#7c3aed" opacity="0.9"/>
+  <rect x="21" y="19" width="1160" height="154" rx="4" fill="#f472b6" opacity="0.35"/>
+
+  <!-- Liquid glowing orbs clipped inside the glass card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="16" y="14" width="1160" height="154" fill="#0f0b1f"/>
+    <circle cx="180" cy="45" r="95" fill="#7c3aed" opacity="0.55" filter="url(#orbBlur)"/>
+    <circle cx="560" cy="155" r="110" fill="#f472b6" opacity="0.38" filter="url(#orbBlur)"/>
+    <circle cx="990" cy="40" r="105" fill="#38bdf8" opacity="0.42" filter="url(#orbBlur)"/>
+    <!-- Frosted liquid glass overlay -->
+    <rect x="16" y="14" width="1160" height="154" fill="url(#glassFill)"/>
+    <rect x="16" y="14" width="1160" height="154" fill="url(#glassSheen)"/>
+    <!-- Specular top edge -->
+    <line x1="16" y1="15.5" x2="1176" y2="15.5" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+  </g>
+
+  <!-- Crisp brutalist outer frame -->
+  <rect x="16" y="14" width="1160" height="154" rx="4" fill="none" stroke="url(#brutalBorder)" stroke-width="2.5"/>
+
+  <!-- Vertical brutalist divider -->
+  <line x1="720" y1="28" x2="720" y2="154" stroke="#e9e4ff" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Left: Identity Block -->
+  <rect x="44" y="34" width="218" height="24" rx="2" fill="#f472b6"/>
+  <text x="54" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0d0a1a" letter-spacing="1.2">ID // ZRKSYY · DEV</text>
+
+  <text x="44" y="98" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" fill="#f5f0ff" letter-spacing="-0.5">KHADIQ ZARKASY</text>
+  <text x="44" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="500" fill="#c4b5fd">Informatics Student  ·  Java &amp; JavaScript Developer</text>
+  <text x="44" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#7dd3fc">Desktop Systems  //  Web Platforms  //  Automation Bots</text>
+
+  <!-- Right: Brutalist-Glass Telemetry Grid -->
+  <!-- Box 1 -->
+  <rect x="748" y="34" width="194" height="54" rx="3" fill="#0d0a1a" fill-opacity="0.55" stroke="#c4b5fd" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="762" y="53" font-family="ui-monospace, monospace" font-size="10.5" fill="#f472b6" font-weight="700" letter-spacing="1">LOCATION</text>
+  <text x="762" y="75" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" fill="#f5f0ff" font-weight="700">Indonesia (UTC+7)</text>
+
+  <!-- Box 2 -->
+  <rect x="954" y="34" width="196" height="54" rx="3" fill="#0d0a1a" fill-opacity="0.55" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="968" y="53" font-family="ui-monospace, monospace" font-size="10.5" fill="#7dd3fc" font-weight="700" letter-spacing="1">LEADERSHIP</text>
+  <text x="968" y="75" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" fill="#f5f0ff" font-weight="700">CSC Treasurer</text>
+
+  <!-- Box 3 -->
+  <rect x="748" y="98" width="194" height="54" rx="3" fill="#0d0a1a" fill-opacity="0.55" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="762" y="117" font-family="ui-monospace, monospace" font-size="10.5" fill="#c4b5fd" font-weight="700" letter-spacing="1">CORE STACK</text>
+  <text x="762" y="139" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" fill="#f5f0ff" font-weight="700">Java · JS · React</text>
+
+  <!-- Box 4 -->
+  <rect x="954" y="98" width="196" height="54" rx="3" fill="#0d0a1a" fill-opacity="0.55" stroke="#f472b6" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="968" y="117" font-family="ui-monospace, monospace" font-size="10.5" fill="#f472b6" font-weight="700" letter-spacing="1">EXPLORING</text>
+  <text x="968" y="139" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" fill="#f5f0ff" font-weight="700">Rust · Systems</text>
+</svg>
